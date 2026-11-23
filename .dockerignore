@@ -1,1 +1,21 @@
+# Secrets & environment
 .env
+.env.*
+
+# Virtual environments & Python caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Git
+.git/
+.gitignore
+
+# Docker & local docs
+Dockerfile
+compose.yaml
+.dockerignore
+LEARNINGS.md
+README.md
