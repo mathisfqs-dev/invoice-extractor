@@ -1,0 +1,96 @@
+{
+  "model": "qwen3:8b",
+  "mode": "text",
+  "verify_tools": false,
+  "count": 3,
+  "exact_match_pct": 100.0,
+  "status_accuracy_pct": 100.0,
+  "field_accuracy_pct": {
+    "invoice_number": 100.0,
+    "invoice_date": 100.0,
+    "due_date": 100.0,
+    "vendor_siren": 100.0,
+    "vendor_vat_number": 100.0,
+    "total_ht": 100.0,
+    "total_vat": 100.0,
+    "total_ttc": 100.0,
+    "lines_exact": 100.0
+  },
+  "mean_latency_ms": 90154.6,
+  "mean_cost_usd": 0.0,
+  "mean_haiku_equiv_cost_usd": 0.0005214,
+  "documents": [
+    {
+      "file": "invoice_001.pdf",
+      "doc_exact_match": true,
+      "predicted_status": "valid",
+      "expected_status": "valid",
+      "status_match": true,
+      "field_scores": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "due_date": true,
+        "vendor_siren": true,
+        "vendor_vat_number": true,
+        "total_ht": true,
+        "total_vat": true,
+        "total_ttc": true,
+        "lines_exact": true
+      },
+      "anomalies": [],
+      "latency_ms": 50336.0,
+      "input_tokens": 1,
+      "output_tokens": 1049,
+      "cost_usd": 0.0,
+      "haiku_equiv_cost_usd": 0.0005246
+    },
+    {
+      "file": "invoice_002.pdf",
+      "doc_exact_match": true,
+      "predicted_status": "valid",
+      "expected_status": "valid",
+      "status_match": true,
+      "field_scores": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "due_date": true,
+        "vendor_siren": true,
+        "vendor_vat_number": true,
+        "total_ht": true,
+        "total_vat": true,
+        "total_ttc": true,
+        "lines_exact": true
+      },
+      "anomalies": [],
+      "latency_ms": 45034.0,
+      "input_tokens": 275,
+      "output_tokens": 917,
+      "cost_usd": 0.0,
+      "haiku_equiv_cost_usd": 0.000486
+    },
+    {
+      "file": "invoice_003.pdf",
+      "doc_exact_match": true,
+      "predicted_status": "valid",
+      "expected_status": "valid",
+      "status_match": true,
+      "field_scores": {
+        "invoice_number": true,
+        "invoice_date": true,
+        "due_date": true,
+        "vendor_siren": true,
+        "vendor_vat_number": true,
+        "total_ht": true,
+        "total_vat": true,
+        "total_ttc": true,
+        "lines_exact": true
+      },
+      "anomalies": [],
+      "latency_ms": 175093.9,
+      "input_tokens": 1,
+      "output_tokens": 1107,
+      "cost_usd": 0.0,
+      "haiku_equiv_cost_usd": 0.0005536
+    }
+  ]
+}

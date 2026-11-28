@@ -9,9 +9,9 @@ VENDORS = [
     ("EDF SA", "552081317", "FR03552081317", "22-30 Avenue de Wagram, 75008 Paris"),
     ("ORANGE SA", "380129866", "FR89380129866", "111 Quai du Président Roosevelt, 92130 Issy-les-Moulineaux"),
     ("OVH SAS", "424761419", "FR22424761419", "2 Rue Kellermann, 59100 Roubaix"),
-    ("SNCF VOYAGEURS", "519037584", "FR12519037584", "4 Rue André Campra, 93210 Saint-Denis"),
-    ("DOCTOLIB SAS", "794598813", "FR45794598813", "54 Quai Charles Pasqua, 92300 Levallois-Perret"),
-    ("FREE PRO SAS", "499247138", "FR60499247138", "8 Rue de la Ville-l'Évêque, 75008 Paris"),
+    ("SNCF VOYAGEURS", "519037584", "FR74519037584", "4 Rue André Campra, 93210 Saint-Denis"),
+    ("DOCTOLIB SAS", "794598813", "FR19794598813", "54 Quai Charles Pasqua, 92300 Levallois-Perret"),
+    ("FREE PRO SAS", "499247138", "FR09499247138", "8 Rue de la Ville-l'Évêque, 75008 Paris"),
 ]
 
 CUSTOMERS = [

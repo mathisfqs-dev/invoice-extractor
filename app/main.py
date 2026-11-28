@@ -15,8 +15,12 @@ from app.llm import ask_llm, stream_ask_llm
 
 
 class AskRequest(BaseModel):
-    question: str = Field(..., min_length=1, description="Question or prompt to send to the LLM")
-    system_prompt: str = "You are a concise financial document assistant. Answer clearly."
+    question: str = Field(
+        ..., min_length=1, description="Question or prompt to send to the LLM"
+    )
+    system_prompt: str = (
+        "You are a concise financial document assistant. Answer clearly."
+    )
     max_tokens: int | None = None
 
 
@@ -46,7 +50,9 @@ def ask_endpoint(req: AskRequest) -> dict[str, Any]:
             max_tokens=req.max_tokens,
         )
     except anthropic.RateLimitError as exc:
-        raise HTTPException(status_code=429, detail=f"LLM rate limit exceeded: {exc.message}") from exc
+        raise HTTPException(
+            status_code=429, detail=f"LLM rate limit exceeded: {exc.message}"
+        ) from exc
     except anthropic.APIConnectionError as exc:
         raise HTTPException(
             status_code=503,
@@ -87,8 +93,16 @@ def ask_stream_endpoint(req: AskRequest) -> StreamingResponse:
 
 @app.post("/documents")
 def upload_and_extract_document(
+    verify_tools: bool = Query(
+        default=True,
+        description="Run external API tool verification (SIREN, VIES, ECB)",
+    ),
     file: UploadFile = File(..., description="Invoice PDF file to extract"),
-    mode: str = Query(default="text", pattern="^(text|pdf)$", description="'text' (PyMuPDF) or 'pdf' (Base64 PDF)"),
+    mode: str = Query(
+        default="text",
+        pattern="^(text|pdf)$",
+        description="'text' (PyMuPDF) or 'pdf' (Base64 PDF)",
+    ),
 ) -> dict[str, Any]:
     filename = file.filename or "uploaded_invoice.pdf"
     pdf_bytes = file.file.read()
@@ -96,9 +110,15 @@ def upload_and_extract_document(
         raise HTTPException(status_code=400, detail="Uploaded PDF file is empty")
 
     try:
-        result = extract_invoice_from_pdf(pdf_bytes=pdf_bytes, mode=mode)
+        result = extract_invoice_from_pdf(
+            pdf_bytes=pdf_bytes,
+            mode=mode,
+            verify_tools=verify_tools,
+        )
     except anthropic.RateLimitError as exc:
-        raise HTTPException(status_code=429, detail=f"LLM rate limit exceeded: {exc.message}") from exc
+        raise HTTPException(
+            status_code=429, detail=f"LLM rate limit exceeded: {exc.message}"
+        ) from exc
     except anthropic.APIConnectionError as exc:
         raise HTTPException(
             status_code=503,
@@ -110,7 +130,9 @@ def upload_and_extract_document(
             detail=f"LLM upstream error ({exc.status_code}): {exc.message}",
         ) from exc
     except Exception as exc:
-        raise HTTPException(status_code=422, detail=f"Invoice extraction failed: {exc}") from exc
+        raise HTTPException(
+            status_code=422, detail=f"Invoice extraction failed: {exc}"
+        ) from exc
 
     stored_doc = insert_document(filename=filename, result=result)
     return stored_doc
@@ -118,7 +140,10 @@ def upload_and_extract_document(
 
 @app.get("/documents")
 def get_documents(
-    status: str | None = Query(default=None, description="Filter by status: 'valid', 'needs_review', or 'failed'"),
+    status: str | None = Query(
+        default=None,
+        description="Filter by status: 'valid', 'needs_review', or 'failed'",
+    ),
 ) -> list[dict[str, Any]]:
     return list_documents(status=status)
 

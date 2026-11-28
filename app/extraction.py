@@ -12,6 +12,7 @@ from pydantic import ValidationError
 from app.config import settings
 from app.llm import LLMCallMetrics, client, compute_cost_usd
 from app.schemas import Invoice, validate_invoice_business_rules
+from app.tools import verify_invoice_with_tools
 
 logger = logging.getLogger("invoice_extractor.extraction")
 
@@ -70,6 +71,7 @@ def _extract_json_substring(raw_text: str) -> str:
 def extract_invoice_from_pdf(
     pdf_bytes: bytes,
     mode: str = "text",
+    verify_tools: bool = False,
 ) -> ExtractionResult:
     """
     Full pipeline:
@@ -202,6 +204,15 @@ def extract_invoice_from_pdf(
             extracted_text_length=text_len,
             metrics=metrics,
         )
+
+    if verify_tools:
+        tool_anomalies, tool_metrics = verify_invoice_with_tools(invoice)
+        anomalies.extend(tool_anomalies)
+        metrics.input_tokens += tool_metrics.input_tokens
+        metrics.output_tokens += tool_metrics.output_tokens
+        metrics.latency_ms += tool_metrics.latency_ms
+        metrics.cost_usd += tool_metrics.cost_usd
+        metrics.haiku_equiv_cost_usd += tool_metrics.haiku_equiv_cost_usd
 
     # Run deterministic accounting business rules
     anomalies.extend(validate_invoice_business_rules(invoice))
