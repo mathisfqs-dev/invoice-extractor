@@ -18,4 +18,6 @@ Dockerfile
 compose.yaml
 .dockerignore
 LEARNINGS.md
+CODE_SUMMARY.md
 README.md
+.vscode/

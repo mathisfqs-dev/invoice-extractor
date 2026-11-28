@@ -11,3 +11,5 @@ wheels/
 .env
 
 LEARNINGS.md
+CODE_SUMMARY.md
+.vscode/

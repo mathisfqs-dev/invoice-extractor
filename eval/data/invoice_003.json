@@ -1,0 +1,37 @@
+{
+  "invoice_number": "FAC-2026-0003",
+  "invoice_date": "2026-11-10",
+  "due_date": "2026-12-10",
+  "vendor_name": "OVH SAS",
+  "vendor_siren": "424761419",
+  "vendor_vat_number": "FR22424761419",
+  "customer_name": "CABINET DUPONT CONSEIL",
+  "currency": "EUR",
+  "lines": [
+    {
+      "description": "Serveur Dédié Bare Metal 64 Go RAM",
+      "quantity": 1.0,
+      "unit_price_ht": 250.0,
+      "vat_rate": 20.0,
+      "total_ht": 250.0
+    },
+    {
+      "description": "Billet TGV Pro Paris - Lyon (Aller-Retour)",
+      "quantity": 1.0,
+      "unit_price_ht": 140.0,
+      "vat_rate": 10.0,
+      "total_ht": 140.0
+    },
+    {
+      "description": "Forfait Électricité Base Professionnel (kWh)",
+      "quantity": 1.0,
+      "unit_price_ht": 1.45,
+      "vat_rate": 20.0,
+      "total_ht": 1.45
+    }
+  ],
+  "total_ht": 391.45,
+  "total_vat": 64.29,
+  "total_ttc": 455.74,
+  "expected_status": "valid"
+}

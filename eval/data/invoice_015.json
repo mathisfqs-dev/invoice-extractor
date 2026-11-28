@@ -1,0 +1,37 @@
+{
+  "invoice_number": "FAC-2026-0015",
+  "invoice_date": "2026-11-18",
+  "due_date": "2026-12-18",
+  "vendor_name": "OVH SAS",
+  "vendor_siren": "424761419",
+  "vendor_vat_number": "FR22424761419",
+  "customer_name": "CABINET DUPONT CONSEIL",
+  "currency": "EUR",
+  "lines": [
+    {
+      "description": "Maintenance logicielle mensuelle",
+      "quantity": 3.0,
+      "unit_price_ht": 300.0,
+      "vat_rate": 20.0,
+      "total_ht": 900.0
+    },
+    {
+      "description": "Serveur Dédié Bare Metal 64 Go RAM",
+      "quantity": 2.0,
+      "unit_price_ht": 250.0,
+      "vat_rate": 20.0,
+      "total_ht": 500.0
+    },
+    {
+      "description": "Prestation d'intégration API IA (Jour/Homme)",
+      "quantity": 3.0,
+      "unit_price_ht": 850.0,
+      "vat_rate": 20.0,
+      "total_ht": 2550.0
+    }
+  ],
+  "total_ht": 3950.0,
+  "total_vat": 790.0,
+  "total_ttc": 4740.0,
+  "expected_status": "valid"
+}

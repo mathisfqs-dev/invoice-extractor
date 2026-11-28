@@ -1,0 +1,30 @@
+{
+  "invoice_number": "FAC-2026-0012",
+  "invoice_date": "2026-11-09",
+  "due_date": "2026-12-09",
+  "vendor_name": "FREE PRO SAS",
+  "vendor_siren": "499247138",
+  "vendor_vat_number": "FR60499247138",
+  "customer_name": "ATELIER LUMIÈRE SAS",
+  "currency": "EUR",
+  "lines": [
+    {
+      "description": "Maintenance logicielle mensuelle",
+      "quantity": 2.0,
+      "unit_price_ht": 300.0,
+      "vat_rate": 20.0,
+      "total_ht": 600.0
+    },
+    {
+      "description": "Billet TGV Pro Paris - Lyon (Aller-Retour)",
+      "quantity": 1.0,
+      "unit_price_ht": 140.0,
+      "vat_rate": 10.0,
+      "total_ht": 140.0
+    }
+  ],
+  "total_ht": 740.0,
+  "total_vat": 134.0,
+  "total_ttc": 874.0,
+  "expected_status": "valid"
+}

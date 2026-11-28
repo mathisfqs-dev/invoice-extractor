@@ -1,0 +1,37 @@
+{
+  "invoice_number": "FAC-2026-0005",
+  "invoice_date": "2026-11-16",
+  "due_date": "2026-12-16",
+  "vendor_name": "DOCTOLIB SAS",
+  "vendor_siren": "794598813",
+  "vendor_vat_number": "FR45794598813",
+  "customer_name": "ACME LOGISTIQUE SAS",
+  "currency": "EUR",
+  "lines": [
+    {
+      "description": "Abonnement Fibre Pro 1 Gbps",
+      "quantity": 10.0,
+      "unit_price_ht": 120.0,
+      "vat_rate": 20.0,
+      "total_ht": 1200.0
+    },
+    {
+      "description": "Billet TGV Pro Paris - Lyon (Aller-Retour)",
+      "quantity": 5.0,
+      "unit_price_ht": 140.0,
+      "vat_rate": 10.0,
+      "total_ht": 700.0
+    },
+    {
+      "description": "Serveur Dédié Bare Metal 64 Go RAM",
+      "quantity": 2.0,
+      "unit_price_ht": 250.0,
+      "vat_rate": 20.0,
+      "total_ht": 500.0
+    }
+  ],
+  "total_ht": 2400.0,
+  "total_vat": 410.0,
+  "total_ttc": 2810.0,
+  "expected_status": "valid"
+}

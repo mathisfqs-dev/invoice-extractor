@@ -1,0 +1,30 @@
+{
+  "invoice_number": "FAC-2026-0002",
+  "invoice_date": "2026-11-07",
+  "due_date": "2026-12-07",
+  "vendor_name": "ORANGE SA",
+  "vendor_siren": "380129866",
+  "vendor_vat_number": "FR89380129866",
+  "customer_name": "BOULANGERIE DU PARC SARL",
+  "currency": "EUR",
+  "lines": [
+    {
+      "description": "Prestation d'intégration API IA (Jour/Homme)",
+      "quantity": 1.0,
+      "unit_price_ht": 850.0,
+      "vat_rate": 20.0,
+      "total_ht": 850.0
+    },
+    {
+      "description": "Maintenance logicielle mensuelle",
+      "quantity": 10.0,
+      "unit_price_ht": 300.0,
+      "vat_rate": 20.0,
+      "total_ht": 3000.0
+    }
+  ],
+  "total_ht": 3850.0,
+  "total_vat": 770.0,
+  "total_ttc": 4620.0,
+  "expected_status": "valid"
+}

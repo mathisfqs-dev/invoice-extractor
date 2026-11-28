@@ -1,0 +1,37 @@
+{
+  "invoice_number": "FAC-2026-0009",
+  "invoice_date": "2026-11-28",
+  "due_date": "2026-12-28",
+  "vendor_name": "OVH SAS",
+  "vendor_siren": "424761419",
+  "vendor_vat_number": "FR22424761419",
+  "customer_name": "ACME LOGISTIQUE SAS",
+  "currency": "EUR",
+  "lines": [
+    {
+      "description": "Serveur Dédié Bare Metal 64 Go RAM",
+      "quantity": 3.0,
+      "unit_price_ht": 250.0,
+      "vat_rate": 20.0,
+      "total_ht": 750.0
+    },
+    {
+      "description": "Forfait Électricité Base Professionnel (kWh)",
+      "quantity": 3.0,
+      "unit_price_ht": 1.45,
+      "vat_rate": 20.0,
+      "total_ht": 4.35
+    },
+    {
+      "description": "Abonnement Fibre Pro 1 Gbps",
+      "quantity": 10.0,
+      "unit_price_ht": 120.0,
+      "vat_rate": 20.0,
+      "total_ht": 1200.0
+    }
+  ],
+  "total_ht": 1954.35,
+  "total_vat": 390.87,
+  "total_ttc": 2345.22,
+  "expected_status": "valid"
+}

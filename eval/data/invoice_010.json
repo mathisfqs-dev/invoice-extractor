@@ -1,0 +1,30 @@
+{
+  "invoice_number": "FAC-2026-0010",
+  "invoice_date": "2026-11-03",
+  "due_date": "2026-12-03",
+  "vendor_name": "SNCF VOYAGEURS",
+  "vendor_siren": "519037584",
+  "vendor_vat_number": "FR12519037584",
+  "customer_name": "BOULANGERIE DU PARC SARL",
+  "currency": "EUR",
+  "lines": [
+    {
+      "description": "Billet TGV Pro Paris - Lyon (Aller-Retour)",
+      "quantity": 1.0,
+      "unit_price_ht": 140.0,
+      "vat_rate": 10.0,
+      "total_ht": 140.0
+    },
+    {
+      "description": "Formation équipe technique (demi-journée)",
+      "quantity": 5.0,
+      "unit_price_ht": 450.0,
+      "vat_rate": 20.0,
+      "total_ht": 2250.0
+    }
+  ],
+  "total_ht": 2390.0,
+  "total_vat": 464.0,
+  "total_ttc": 2854.0,
+  "expected_status": "valid"
+}

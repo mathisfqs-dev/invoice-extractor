@@ -1,0 +1,37 @@
+{
+  "invoice_number": "FAC-2026-0007",
+  "invoice_date": "2026-11-22",
+  "due_date": "2026-12-22",
+  "vendor_name": "EDF SA",
+  "vendor_siren": "552081317",
+  "vendor_vat_number": "FR03552081317",
+  "customer_name": "CABINET DUPONT CONSEIL",
+  "currency": "EUR",
+  "lines": [
+    {
+      "description": "Prestation d'intégration API IA (Jour/Homme)",
+      "quantity": 3.0,
+      "unit_price_ht": 850.0,
+      "vat_rate": 20.0,
+      "total_ht": 2550.0
+    },
+    {
+      "description": "Maintenance logicielle mensuelle",
+      "quantity": 3.0,
+      "unit_price_ht": 300.0,
+      "vat_rate": 20.0,
+      "total_ht": 900.0
+    },
+    {
+      "description": "Forfait Électricité Base Professionnel (kWh)",
+      "quantity": 2.0,
+      "unit_price_ht": 1.45,
+      "vat_rate": 20.0,
+      "total_ht": 2.9
+    }
+  ],
+  "total_ht": 3452.9,
+  "total_vat": 690.58,
+  "total_ttc": 4143.48,
+  "expected_status": "valid"
+}

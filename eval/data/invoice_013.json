@@ -1,0 +1,37 @@
+{
+  "invoice_number": "FAC-2026-0013",
+  "invoice_date": "2026-11-12",
+  "due_date": "2026-12-12",
+  "vendor_name": "EDF SA",
+  "vendor_siren": "552081317",
+  "vendor_vat_number": "FR03552081317",
+  "customer_name": "ACME LOGISTIQUE SAS",
+  "currency": "EUR",
+  "lines": [
+    {
+      "description": "Abonnement Fibre Pro 1 Gbps",
+      "quantity": 3.0,
+      "unit_price_ht": 120.0,
+      "vat_rate": 20.0,
+      "total_ht": 360.0
+    },
+    {
+      "description": "Maintenance logicielle mensuelle",
+      "quantity": 1.0,
+      "unit_price_ht": 300.0,
+      "vat_rate": 20.0,
+      "total_ht": 300.0
+    },
+    {
+      "description": "Serveur Dédié Bare Metal 64 Go RAM",
+      "quantity": 2.0,
+      "unit_price_ht": 250.0,
+      "vat_rate": 20.0,
+      "total_ht": 500.0
+    }
+  ],
+  "total_ht": 1160.0,
+  "total_vat": 232.0,
+  "total_ttc": 1392.0,
+  "expected_status": "valid"
+}

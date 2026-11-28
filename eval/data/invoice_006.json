@@ -1,0 +1,30 @@
+{
+  "invoice_number": "FAC-2026-0006",
+  "invoice_date": "2026-11-19",
+  "due_date": "2026-12-19",
+  "vendor_name": "FREE PRO SAS",
+  "vendor_siren": "499247138",
+  "vendor_vat_number": "FR60499247138",
+  "customer_name": "BOULANGERIE DU PARC SARL",
+  "currency": "EUR",
+  "lines": [
+    {
+      "description": "Fourniture matériel réseau Switch 24 ports",
+      "quantity": 3.0,
+      "unit_price_ht": 180.0,
+      "vat_rate": 20.0,
+      "total_ht": 540.0
+    },
+    {
+      "description": "Billet TGV Pro Paris - Lyon (Aller-Retour)",
+      "quantity": 1.0,
+      "unit_price_ht": 140.0,
+      "vat_rate": 10.0,
+      "total_ht": 140.0
+    }
+  ],
+  "total_ht": 680.0,
+  "total_vat": 122.0,
+  "total_ttc": 802.0,
+  "expected_status": "valid"
+}

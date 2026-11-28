@@ -1,0 +1,30 @@
+{
+  "invoice_number": "FAC-2026-0018",
+  "invoice_date": "2026-11-27",
+  "due_date": "2026-12-27",
+  "vendor_name": "FREE PRO SAS",
+  "vendor_siren": "499247138",
+  "vendor_vat_number": "FR60499247138",
+  "customer_name": "BOULANGERIE DU PARC SARL",
+  "currency": "EUR",
+  "lines": [
+    {
+      "description": "Forfait Électricité Base Professionnel (kWh)",
+      "quantity": 3.0,
+      "unit_price_ht": 1.45,
+      "vat_rate": 20.0,
+      "total_ht": 4.35
+    },
+    {
+      "description": "Maintenance logicielle mensuelle",
+      "quantity": 1.0,
+      "unit_price_ht": 300.0,
+      "vat_rate": 20.0,
+      "total_ht": 300.0
+    }
+  ],
+  "total_ht": 354.35,
+  "total_vat": 60.87,
+  "total_ttc": 365.22,
+  "expected_status": "needs_review"
+}
