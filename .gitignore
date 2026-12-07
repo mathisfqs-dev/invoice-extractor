@@ -13,3 +13,4 @@ wheels/
 LEARNINGS.md
 CODE_SUMMARY.md
 .vscode/.DS_Store
+.vscode/settings.json
