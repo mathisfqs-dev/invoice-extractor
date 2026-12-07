@@ -239,7 +239,7 @@ def execute_tool(name: str, tool_input: dict[str, Any]) -> dict[str, Any]:
 
 
 # ============================================================================
-# 3. MANUAL AGENTIC TOOL-CALLING LOOP (Zero-Magic Implementation)
+# 3. AGENTIC TOOL-CALLING LOOP
 # ============================================================================
 
 VERIFICATION_SYSTEM_PROMPT = """You are a French B2B invoice compliance auditor.

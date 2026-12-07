@@ -28,7 +28,7 @@ HAIKU_REFERENCE_PRICING_PER_1M: tuple[float, float] = (0.10, 0.50)
 
 @dataclass
 class LLMCallMetrics:
-    """Plain data container (like a Dart class with final fields) holding one call's stats."""
+    """Data container holding token usage, latency, and cost metrics for one LLM call."""
     model: str
     input_tokens: int
     output_tokens: int
@@ -125,7 +125,7 @@ def stream_ask_llm(
     max_tokens: int | None = None,
 ) -> Iterator[str]:
     """
-    Generator (like `Stream<String>` with `yield` in Dart) that yields Server-Sent Events (SSE)
+    Generator that yields Server-Sent Events (SSE)
     as tokens arrive from the LLM, then logs final token usage & cost at the end of the stream.
     """
     effective_max_tokens = max_tokens or settings.llm_max_tokens

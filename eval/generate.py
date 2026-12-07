@@ -4,7 +4,7 @@ from pathlib import Path
 
 import fitz  # PyMuPDF
 
-# Real French companies with valid 9-digit SIREN numbers (for Day 5 Government API tool-calling!)
+# Real French companies with valid 9-digit SIREN and intra-EU VAT numbers
 VENDORS = [
     ("EDF SA", "552081317", "FR03552081317", "22-30 Avenue de Wagram, 75008 Paris"),
     ("ORANGE SA", "380129866", "FR89380129866", "111 Quai du Président Roosevelt, 92130 Issy-les-Moulineaux"),

@@ -12,4 +12,4 @@ wheels/
 
 LEARNINGS.md
 CODE_SUMMARY.md
-.vscode/
+.vscode/.DS_Store
